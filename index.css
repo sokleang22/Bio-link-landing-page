@@ -1,0 +1,15 @@
+/* Shared global reset — identical in all 3 original stylesheets,
+   so it's kept here once instead of duplicated per page. */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+}
