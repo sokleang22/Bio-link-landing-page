@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { cx } from './cx.js';
 import styles from './Home.module.css';
+import profilePicture from './Ichigo (1).jpeg';
 
 // All the social/link cards live in one array now — add, remove, or
 // reorder links by editing this list instead of hunting through JSX.
@@ -197,7 +198,7 @@ export default function Home() {
         <div className={styles['profile-section']}>
           <div className={styles['avatar-ring']}>
             <div className={styles.avatar}>
-              <img src="/Ichigo%20(1).jpeg" alt="Ryometo" />
+              <img src={profilePicture} alt="Ryometo" />
             </div>
           </div>
           <h1 className={styles['profile-name']}>Ryometo.</h1>
